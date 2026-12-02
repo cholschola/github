@@ -2,4 +2,6 @@ The data collected by an investigator is in raw form and cannot offer any meanin
 
 new content
 
+new
+
 Variable is a term derived from the word 'vary', meaning 'to change' or 'to differ'. Therefore, variables are the characteristics that change or differ. A variable refers to the quantity or characteristic whose value varies from one investigation to another. The difference in the value of a variable may be with respect to a place, item, individual, or time, and each value within this range is known as Variate. 
