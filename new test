@@ -1,0 +1,49 @@
+Prerequisites
+Before calling this API, please ensure that the current identity (tenant_access_token or user_access_token) already has the necessary permissions to read, edit, or perform other actions on cloud documents. Otherwise, the API will return an HTTP 403 or 400 status code. For more information, refer to How to Grant Document Permissions to Applications or Users.
+
+Request
+Facts	
+HTTP URL	
+https://open.feishu.cn/open-apis/docx/v1/documents/:document_id/raw_content
+
+HTTP Method	
+GET
+
+Rate Limit	
+Special Rate Limit
+
+Supported app types	
+Custom apps
+Store apps
+
+Required scopes 
+Enable any scope from the list
+Create and edit upgraded Docs
+View upgraded Docs
+Request header
+Parameter	Type	Required	Description
+Authorization
+
+string
+
+Yes
+
+When calling an API, the app needs to authenticate its identity through an access token. The data obtained with different types of access tokens may vary. Refer to Choose and obtain access tokens.
+
+Value format: "Bearer access_token"
+
+Supported options are:
+
+tenant_access_token
+Call the API on behalf of the app. The range of readable and writable data is determined by the app's own data access range. Refer to Get custom app's tenant_access_token or Get store app's tenant_access_token. Example value: "Bearer t-g1044qeGEDXTB6NDJOGV4JQCYDGHRBARFTGT1234"
+
+user_access_token
+Call the API on behalf of the logged-in user. The range of readable and writable data is determined by the user's data access range. Refer to Get user_access_token. Example value: "Bearer u-cjz1eKCEx289x1TXEiQJqAh5171B4gDHPq00l0GE1234"
+
+Content-Type
+
+string
+
+Yes
+
+Fixed value: "application/json; charset=utf-8"
